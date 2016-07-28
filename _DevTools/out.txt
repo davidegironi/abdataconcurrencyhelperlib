@@ -1,0 +1,289 @@
+﻿**********************
+Inizio trascrizione Windows PowerShell
+Ora di inizio: 20160727225718
+Nome utente: DGIRONI-WIN\Davide Gironi
+Esegui come utente: DGIRONI-WIN\Davide Gironi
+Computer: DGIRONI-WIN (Microsoft Windows NT 10.0.10240.0)
+Applicazione host: powershell -Command & { [Console]::WindowWidth = 150; [Console]::WindowHeight = 50; Start-Transcript out.txt; Import-Module .\Tools\PSake\psake.psm1; Invoke-psake '.\Tools\AutoBuilder\AutoBuilder.ps1' -task TestConsole; Remove-Module psake; ; Stop-Transcript; exit $lastexitcode}
+ID processo: 7652
+PSVersion: 5.0.10240.16384
+WSManStackVersion: 3.0
+SerializationVersion: 1.1.0.1
+CLRVersion: 4.0.30319.42000
+BuildVersion: 10.0.10240.16384
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0.10240.16384
+PSRemotingProtocolVersion: 2.3
+**********************
+Trascrizione avviata. File di output: out.txt
+psake version 4.6.0
+Copyright (c) 2010-2014 James Kovacs & Contributors
+
+Executing TestConsoleSet
+$testconsole = 1
+Executing Build
+Building Release  ABDataConcurrencyHelperLib
+
+Microsoft (R) Build Engine versione 4.6.1055.0
+[Microsoft .NET Framework versione 4.0.30319.42000]
+Copyright (C) Microsoft Corporation. Tutti i diritti riservati.
+
+Compilazione dei progetti nella soluzione uno alla volta. Per abilitare la compilazione parallela, aggiungere l'opzione "/m".
+Compilazione avviata 27/07/2016 22:57:19.
+Progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib.sln" sul nodo 1 (destin
+azioni: Clean;Rebuild).
+ValidateSolutionConfiguration:
+  Compilazione della configurazione di soluzione "Release|Any CPU" in corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole\ABDataC
+oncurrencyHelper.TestConsole.csproj" (2) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDat
+aConcurrencyHelperLib.sln" (1) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.TestConsole.exe.config" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.TestConsole.exe" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.TestConsole.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\log4net.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit-console-runner.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit-gui-runner.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.core.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.core.interfaces.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.uiexception.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.uikit.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.util.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.framework.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.Test.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\ABDataConcurrencyHelper.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\bin\Release\nunit.framework.xml" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\obj\Release\ABDataConcurrencyHelper.TestConsole.csprojResolveAssemblyReference.cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\obj\Release\ABDataConcurrencyHelper.TestConsole.exe" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole
+\obj\Release\ABDataConcurrencyHelper.TestConsole.pdb" in corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\ABDataConcurre
+ncyHelper.Test.csproj" (3) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHe
+lper.TestConsole\ABDataConcurrencyHelper.TestConsole.csproj" (2) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\ABDataConcurrencyHelper.Test.dll.config" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\ABDataConcurrencyHelper.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\ABDataConcurrencyHelper.Test.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\ABDataConcurrencyHelper.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\nunit.framework.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\ABDataConcurrencyHelper.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Re
+lease\nunit.framework.xml" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\obj\Re
+lease\ABDataConcurrencyHelper.Test.csprojResolveAssemblyReference.cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\obj\Re
+lease\ABDataConcurrencyHelper.Test.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\obj\Re
+lease\ABDataConcurrencyHelper.Test.pdb" in corso.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\ABDataConcurrencyHe
+lper.csproj" (4) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\
+ABDataConcurrencyHelper.Test.csproj" (3) sul nodo 1 (destinazioni: Clean).
+CoreClean:
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\Release
+\ABDataConcurrencyHelper.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\Release
+\ABDataConcurrencyHelper.pdb" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\obj\Release
+\ABDataConcurrencyHelper.csprojResolveAssemblyReference.cache" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\obj\Release
+\ABDataConcurrencyHelper.dll" in corso.
+  Eliminazione del file "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\obj\Release
+\ABDataConcurrencyHelper.pdb" in corso.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\ABDataConcurr
+encyHelper.csproj" (destinazioni: Clean) completata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\ABDataCo
+ncurrencyHelper.Test.csproj" (destinazioni: Clean) completata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole\A
+BDataConcurrencyHelper.TestConsole.csproj" (destinazioni: Clean) completata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\ABDataConcurrencyHe
+lper.csproj" (4:3) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib.
+sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /errorreport:prompt /warn:4 /define:CODE_ANALYSIS;TR
+ACE /highentropyva+ /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\Microsoft.CSharp.dll" /reference:"
+C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.dll" /reference:"C:\Program Files (x86)\Reference Assembl
+ies\Microsoft\Framework\.NETFramework\v4.5\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework
+\v4.5\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Data.d
+ll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.dll" /reference:"C:\Program Files (x86)\Ref
+erence Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\
+.NETFramework\v4.5\System.Xml.Linq.dll" /debug:pdbonly /filealign:512 /optimize+ /out:obj\Release\ABDataConcurrencyHelper.dll /subsystemversion:6.00
+/target:library /warnaserror+ /utf8output ABDataConcurrencyHelper.cs Objects\ConnectionsStatus.cs Properties\AssemblyInfo.cs "C:\Users\Davide Gironi\
+AppData\Local\Temp\.NETFramework,Version=v4.5.AssemblyAttributes.cs"
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.dll" a "bin\Release\ABDataConcurrencyHelper.dll".
+  ABDataConcurrencyHelper -> D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\Rel
+ease\ABDataConcurrencyHelper.dll
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.pdb" a "bin\Release\ABDataConcurrencyHelper.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\ABDataConcurr
+encyHelper.csproj" (destinazioni: Rebuild) completata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\ABDataConcurre
+ncyHelper.Test.csproj" (3:3) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrency
+HelperLib.sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /errorreport:prompt /warn:4 /define:CODE_ANALYSIS;TR
+ACE /highentropyva+ /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\
+Release\ABDataConcurrencyHelper.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.dll" /re
+ference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.2.6.4\lib\nunit.framework.dll" /refe
+rence:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Configuration.dll" /reference:"C:\Program Files (x86
+)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Core.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Fram
+ework\.NETFramework\v4.5\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.dll"
+/debug:pdbonly /filealign:512 /optimize+ /out:obj\Release\ABDataConcurrencyHelper.Test.dll /subsystemversion:6.00 /target:library /warnaserror+ /utf8
+output ABDataConcurrencyHelperTest.cs Properties\AssemblyInfo.cs "C:\Users\Davide Gironi\AppData\Local\Temp\.NETFramework,Version=v4.5.AssemblyAttrib
+utes.cs"
+_CopyFilesMarkedCopyLocal:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\Release\ABD
+ataConcurrencyHelper.dll" a "bin\Release\ABDataConcurrencyHelper.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.2.6.4\lib\nunit.framewor
+k.dll" a "bin\Release\nunit.framework.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper\bin\Release\ABD
+ataConcurrencyHelper.pdb" a "bin\Release\ABDataConcurrencyHelper.pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.2.6.4\lib\nunit.framewor
+k.xml" a "bin\Release\nunit.framework.xml".
+_CopyAppConfigFile:
+  Copia del file da "App.config" a "bin\Release\ABDataConcurrencyHelper.Test.dll.config".
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.Test.dll" a "bin\Release\ABDataConcurrencyHelper.Test.dll".
+  ABDataConcurrencyHelper.Test -> D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Te
+st\bin\Release\ABDataConcurrencyHelper.Test.dll
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.Test.pdb" a "bin\Release\ABDataConcurrencyHelper.Test.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\ABDataCo
+ncurrencyHelper.Test.csproj" (destinazioni: Rebuild) completata.
+Compilazione di "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole\ABDataC
+oncurrencyHelper.TestConsole.csproj" (2:2) dal progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABD
+ataConcurrencyHelperLib.sln" (1) sul nodo 1 (destinazioni: Rebuild).
+GenerateTargetFrameworkMonikerAttribute:
+La destinazione "GenerateTargetFrameworkMonikerAttribute" verrà ignorata. Tutti i file di output sono aggiornati rispetto ai file di input.
+CoreCompile:
+  C:\Windows\Microsoft.NET\Framework64\v4.0.30319\Csc.exe /noconfig /nowarn:1701,1702 /nostdlib+ /platform:AnyCPU /errorreport:prompt /warn:4 /define
+:CODE_ANALYSIS;TRACE /highentropyva+ /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcu
+rrencyHelper.Test\bin\Release\ABDataConcurrencyHelper.Test.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcu
+rrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\log4net.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framewo
+rk\.NETFramework\v4.5\Microsoft.CSharp.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\mscorlib.d
+ll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\l
+ib\nunit-console-runner.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runn
+ers.lite.2.6.3.20131019\lib\nunit-gui-runner.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLi
+b\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.core.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConc
+urrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.core.interfaces.dll" /reference:"D:\Projects AvioBrain\Software\VS2\ABDataConcu
+rrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.uiexception.dll" /reference:"D:\Projects AvioBrain\So
+ftware\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.uikit.dll" /reference:"D:\Proje
+cts AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131019\lib\nunit.util.dll" /refe
+rence:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Core.dll" /reference:"C:\Program Files (x86)\Referen
+ce Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Data.DataSetExtensions.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Micro
+soft\Framework\.NETFramework\v4.5\System.Data.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\Sys
+tem.dll" /reference:"C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.dll" /reference:"C:\Program Files
+(x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.5\System.Xml.Linq.dll" /debug:pdbonly /filealign:512 /optimize+ /out:obj\Release\ABDa
+taConcurrencyHelper.TestConsole.exe /subsystemversion:6.00 /target:exe /warnaserror+ /utf8output Program.cs Properties\AssemblyInfo.cs "C:\Users\Davi
+de Gironi\AppData\Local\Temp\.NETFramework,Version=v4.5.AssemblyAttributes.cs"
+_CopyFilesMarkedCopyLocal:
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\ABDataConcurrencyHelper.Test.dll" a "bin\Release\ABDataConcurrencyHelper.Test.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\log4net.dll" a "bin\Release\log4net.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit-console-runner.dll" a "bin\Release\nunit-console-runner.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit-gui-runner.dll" a "bin\Release\nunit-gui-runner.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit.core.dll" a "bin\Release\nunit.core.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit.core.interfaces.dll" a "bin\Release\nunit.core.interfaces.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit.uiexception.dll" a "bin\Release\nunit.uiexception.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit.uikit.dll" a "bin\Release\nunit.uikit.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\packages\NUnit.Runners.lite.2.6.3.20131
+019\lib\nunit.util.dll" a "bin\Release\nunit.util.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\ABDataConcurrencyHelper.dll" a "bin\Release\ABDataConcurrencyHelper.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\nunit.framework.dll" a "bin\Release\nunit.framework.dll".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\ABDataConcurrencyHelper.Test.pdb" a "bin\Release\ABDataConcurrencyHelper.Test.pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\ABDataConcurrencyHelper.pdb" a "bin\Release\ABDataConcurrencyHelper.pdb".
+  Copia del file da "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.Test\bin\Releas
+e\nunit.framework.xml" a "bin\Release\nunit.framework.xml".
+_CopyAppConfigFile:
+  Copia del file da "app.config" a "bin\Release\ABDataConcurrencyHelper.TestConsole.exe.config".
+CopyFilesToOutputDirectory:
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.TestConsole.exe" a "bin\Release\ABDataConcurrencyHelper.TestConsole.exe".
+  ABDataConcurrencyHelper.TestConsole -> D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHe
+lper.TestConsole\bin\Release\ABDataConcurrencyHelper.TestConsole.exe
+  Copia del file da "obj\Release\ABDataConcurrencyHelper.TestConsole.pdb" a "bin\Release\ABDataConcurrencyHelper.TestConsole.pdb".
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelper.TestConsole\A
+BDataConcurrencyHelper.TestConsole.csproj" (destinazioni: Rebuild) completata.
+Compilazione progetto "D:\Projects AvioBrain\Software\VS2\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib\ABDataConcurrencyHelperLib.sln" (dest
+inazioni: Clean;Rebuild) completata.
+
+Compilazione completata.
+    Avvisi: 0
+    Errori: 0
+
+Tempo trascorso 00:00:01.52
+
+Executing Test
+Running tests  ABDataConcurrencyHelper.Test
+NUnit-Console version 2.6.2.12296
+Copyright (C) 2002-2012 Charlie Poole.
+Copyright (C) 2002-2004 James W. Newkirk, Michael C. Two, Alexei A. Vorontsov.
+Copyright (C) 2000-2002 Philip Craig.
+All Rights Reserved.
+
+Runtime Environment -
+   OS Version: Microsoft Windows NT 6.2.9200.0
+  CLR Version: 2.0.50727.8669 ( Net 3.5 )
+
+ProcessModel: Default    DomainUsage: Single
+Execution Runtime: net-3.5
+.........
+Tests run: 9, Errors: 0, Failures: 0, Inconclusive: 0, Time: 0,7905142 seconds
+  Not run: 0, Invalid: 0, Ignored: 0, Skipped: 0
+
+
+
+Build Succeeded!
+
+----------------------------------------------------------------------
+Build Time Report
+----------------------------------------------------------------------
+Name           Duration
+----           --------
+TestConsoleSet 00:00:00.0772370
+Build          00:00:01.9710109
+Test           00:00:04.4136677
+TestConsole    00:00:00
+Total:         00:00:06.5998353
+**********************
+Fine trascrizione Windows PowerShell
+Ora di fine: 20160727225726
+**********************
