@@ -5,12 +5,12 @@
 // Please refer to LICENSE file for licensing information.
 #endregion
 
+using AB.DataConcurrencyHelper.Objects;
 using System;
-using System.Linq;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
-using AB.DataConcurrencyHelper.Objects;
+using System.Linq;
 
 namespace AB.DataConcurrencyHelper
 {
@@ -142,7 +142,7 @@ FROM dch_connectionsstatus
 WHERE connectionsstatus_id = @connectionsstatus_id";
                 sql_cm1.Parameters.Add("@connectionsstatus_id", SqlDbType.Int).Value = id;
                 sql_rd1 = sql_cm1.ExecuteReader();
-                if(sql_rd1.Read())
+                if (sql_rd1.Read())
                 {
                     ret = new ConnectionsStatus()
                     {
@@ -399,7 +399,7 @@ VALUES(
     GETDATE()
 )";
                 switch (status)
-                { 
+                {
                     case Status.Editing:
                         sql_cm1.Parameters.Add("@connectionsstatus_status", SqlDbType.Char).Value = 'E';
                         break;
