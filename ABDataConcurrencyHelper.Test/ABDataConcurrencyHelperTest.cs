@@ -34,25 +34,25 @@ namespace AB.DataConcurrencyHelper.Test
         [Test]
         public void SetStats1()
         {
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "1", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
-            Assert.IsFalse(dataConcurrencyHelper.SetStatus("DB1", "Table1", "1", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "2", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "1", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "1", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(false));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "2", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
         }
 
         [Test]
         public void GetStatus1()
         {
             Assert.That(dataConcurrencyHelper.GetStatus("DB1", "Table1", "3"), Is.EqualTo(null));
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "3", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "3", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
             Assert.That(dataConcurrencyHelper.GetStatus("DB1", "Table1", "3"), Is.EqualTo(ABDataConcurrencyHelper.Status.Editing));
         }
 
         [Test]
         public void ResetStatus1()
         {
-            Assert.IsFalse(dataConcurrencyHelper.ResetStatus("DB1", "Table1", "4"));
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "4", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
-            Assert.IsTrue(dataConcurrencyHelper.ResetStatus("DB1", "Table1", "4"));
+            Assert.That(dataConcurrencyHelper.ResetStatus("DB1", "Table1", "4"), Is.EqualTo(false));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "4", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
+            Assert.That(dataConcurrencyHelper.ResetStatus("DB1", "Table1", "4"), Is.EqualTo(true));
         }
         
         [Test]
@@ -60,13 +60,13 @@ namespace AB.DataConcurrencyHelper.Test
         {
             List<ConnectionsStatus> connectionsStatus = dataConcurrencyHelper.List().ToList();
             foreach (ConnectionsStatus c in connectionsStatus.Where(r => r.Logusername == logUsername))
-                Assert.IsTrue(dataConcurrencyHelper.Remove(c.Id));
+                Assert.That(dataConcurrencyHelper.Remove(c.Id), Is.EqualTo(true));
             
             connectionsStatus = dataConcurrencyHelper.List().ToList();
             Assert.That(connectionsStatus.Where(r => r.Logusername == logUsername).Count(), Is.EqualTo(0));
 
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "7", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "8", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "7", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "8", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
 
             connectionsStatus = dataConcurrencyHelper.List().ToList();
             Assert.That(connectionsStatus.Where(r => r.Logusername == logUsername).Count(), Is.EqualTo(2));
@@ -75,8 +75,8 @@ namespace AB.DataConcurrencyHelper.Test
         [Test]
         public void Remove1()
         {
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "5", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "6", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "5", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "6", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
 
             List<ConnectionsStatus> connectionsStatus = dataConcurrencyHelper.List().ToList();
             Assert.That(connectionsStatus.Where(r => r.Logusername == logUsername).Count(), Is.AtLeast(1));
@@ -85,19 +85,19 @@ namespace AB.DataConcurrencyHelper.Test
             foreach (ConnectionsStatus c in connectionsStatus.Where(r => r.Logusername == logUsername))
             {
                 lastIdremoved = c.Id;
-                Assert.IsTrue(dataConcurrencyHelper.Remove(c.Id));
+                Assert.That(dataConcurrencyHelper.Remove(c.Id), Is.EqualTo(true));
             }
 
             connectionsStatus = dataConcurrencyHelper.List().ToList();
             Assert.That(connectionsStatus.Where(r => r.Logusername == logUsername).Count(), Is.EqualTo(0));
 
-            Assert.IsFalse(dataConcurrencyHelper.Remove(lastIdremoved));
+            Assert.That(dataConcurrencyHelper.Remove(lastIdremoved), Is.EqualTo(false));
         }
 
         [Test]
         public void Purge1()
         {
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "9", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "9", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
 
             Assert.That(dataConcurrencyHelper.PurgeConnectionsStatus(-1), Is.AtLeast(1));
 
@@ -107,7 +107,7 @@ namespace AB.DataConcurrencyHelper.Test
         [Test]
         public void Find1()
         {
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "10", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "10", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
 
             List<ConnectionsStatus> connectionsStatus = dataConcurrencyHelper.List().ToList();
             Assert.That(connectionsStatus.Where(r => r.Logusername == logUsername).Count(), Is.AtLeast(1));
@@ -121,7 +121,7 @@ namespace AB.DataConcurrencyHelper.Test
         [Test]
         public void Find2()
         {
-            Assert.IsTrue(dataConcurrencyHelper.SetStatus("DB1", "Table1", "11", application, logUsername, ABDataConcurrencyHelper.Status.Editing));
+            Assert.That(dataConcurrencyHelper.SetStatus("DB1", "Table1", "11", application, logUsername, ABDataConcurrencyHelper.Status.Editing), Is.EqualTo(true));
 
             Assert.That(dataConcurrencyHelper.Find("DB1", "Table1", "11"), Is.Not.EqualTo(null));
             Assert.That(dataConcurrencyHelper.Find("DB1", "Table1xx", "1"), Is.EqualTo(null));
