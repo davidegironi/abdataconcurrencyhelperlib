@@ -1,7 +1,7 @@
 About
 ===
 
-**ABDataConcurrencyHelper** is an open source *.NET* **concurrency helper library**, it will help you to manage concurrency in your project. 
+**ABDataConcurrencyHelperLib** is a .NET library for tracking concurrent access to SQL records. 
 
 ## Development
 
