@@ -3,10 +3,10 @@
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <RootNamespace>AB.DataConcurrencyHelper</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.2.32417.1</Version>
-    <AssemblyVersion>1.2.32417.1</AssemblyVersion>
-    <FileVersion>1.2.32417.1</FileVersion>
-    <PackageVersion>1.2.32417.1</PackageVersion>
+    <Version>1.2.32418.1</Version>
+    <AssemblyVersion>1.2.32418.1</AssemblyVersion>
+    <FileVersion>1.2.32418.1</FileVersion>
+    <PackageVersion>1.2.32418.1</PackageVersion>
     <AssemblyTitle>ABDataConcurrencyHelper</AssemblyTitle>
     <Title>Concurrency Helper</Title>
     <Product>Concurrency Helper</Product>
@@ -14,10 +14,10 @@
     <Authors>Davide Gironi</Authors>
     <Company>AvioBrain</Company>
     <Copyright>Copyright (c) Davide Gironi, 2015</Copyright>
-    <RepositoryUrl>https://github.com/davidegironi/abdataconcurrencyhelper</RepositoryUrl>
+    <RepositoryUrl>https://github.com/davidegironi/abdataconcurrencyhelperlib</RepositoryUrl>
     <PackageId>AvioBrain.DataConcurrencyHelper</PackageId>
     <PackageTags>Concurrency, Helper, Generic, SQL</PackageTags>
-    <PackageProjectUrl>https://github.com/davidegironi/abdataconcurrencyhelper</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/davidegironi/abdataconcurrencyhelperlib</PackageProjectUrl>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <PackageIcon>ico_dchlib.png</PackageIcon>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
