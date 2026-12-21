@@ -37,9 +37,9 @@ Projects scanned: 2. Package/version entries: 56.
 | NUnit3TestAdapter | 4.6.0 | Direct | netcoreapp3.1 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | NUnit3TestAdapter | 6.3.1 | Direct | net472, net8.0 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | runtime.native.System.Data.SqlClient.sni | 4.7.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
-| runtime.win-arm64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | Not found in local NuGet metadata | Manual review required |
-| runtime.win-x64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | Not found in local NuGet metadata | Manual review required |
-| runtime.win-x86.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| runtime.win-arm64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
+| runtime.win-x64.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
+| runtime.win-x86.runtime.native.System.Data.SqlClient.sni | 4.4.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | http://go.microsoft.com/fwlink/?LinkId=329770 | URL only; manual review required |
 | System.Buffers | 4.6.1 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Collections.Immutable | 10.0.0 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Configuration.ConfigurationManager | 6.0.1 | Direct | netcoreapp3.1 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
@@ -52,7 +52,7 @@ Projects scanned: 2. Package/version entries: 56.
 | System.Memory | 4.5.4 | Transitive | netcoreapp3.1 | ABDataConcurrencyHelper.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Memory | 4.6.3 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Numerics.Vectors | 4.6.1 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
-| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABDataConcurrencyHelper.Test.csproj | Not found in local NuGet metadata | Manual review required |
+| System.Reflection.Metadata | 1.6.0 | Transitive | netcoreapp3.1 | ABDataConcurrencyHelper.Test.csproj | https://github.com/dotnet/corefx/blob/master/LICENSE.TXT | URL only; manual review required |
 | System.Reflection.Metadata | 8.0.0 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Runtime.CompilerServices.Unsafe | 6.1.2 | Transitive | net472 | ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
 | System.Security.AccessControl | 4.7.0 | Transitive | net8.0, netcoreapp3.1 | ABDataConcurrencyHelper.csproj, ABDataConcurrencyHelper.Test.csproj | MIT | NuGet expression; verify package terms |
